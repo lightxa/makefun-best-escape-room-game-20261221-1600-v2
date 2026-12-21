@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Velvet Curtain — Escape the Orpheum</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="stage">
+  <header id="topbar">
+    <div id="title-block">
+      <h1>The Velvet Curtain</h1>
+      <p>Backstage at the Orpheum · the stage door is locked three ways</p>
+    </div>
+    <div id="hud">
+      <span id="lock-status" title="Locks opened">🔒 0 / 3 locks</span>
+      <span id="timer" title="Time in the room">00:00</span>
+      <button id="hint-btn" type="button">💡 Hint</button>
+      <button id="sound-btn" type="button">🔊 Sound</button>
+      <button id="restart-btn" type="button">↻ Restart</button>
+    </div>
+  </header>
+
+  <section id="room-wrap" aria-label="The backstage room">
+    <div id="room"></div>
+    <div id="toast" hidden></div>
+  </section>
+
+  <footer id="bottombar">
+    <div id="inventory-wrap">
+      <span id="inventory-label">Inventory</span>
+      <div id="inventory" aria-label="Inventory"></div>
+    </div>
+    <p id="message" role="status">The show ended an hour ago. Someone locked the stage door from the outside — chain, keypad and rope. Everything you need is in this room.</p>
+  </footer>
+
+  <div id="modal-backdrop" hidden>
+    <div id="modal" role="dialog" aria-modal="true">
+      <button id="modal-close" type="button" aria-label="Close">✕</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <div id="win-overlay" hidden>
+    <div id="win-card">
+      <p id="win-kicker">✦ ENCORE ✦</p>
+      <h2>You slipped out the stage door</h2>
+      <p id="win-text">Cold night air, wet cobblestones, and the marquee buzzing behind you. Nobody saw the understudy leave.</p>
+      <div id="win-stats"></div>
+      <button id="win-restart" type="button">Play again</button>
+    </div>
+  </div>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
