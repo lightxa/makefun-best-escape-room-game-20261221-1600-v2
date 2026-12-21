@@ -74,3 +74,9 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
   library
 
 MIT licensed; see `LICENSE`.
+
+A note on fairness: every clue needed for the three locks is visible in the
+room before it is needed, and no lock asks for information from outside the
+game. A first-time player who examines everything can finish without hints;
+the hint tiers exist so a stuck player can trade grade for momentum instead
+of abandoning the room.
